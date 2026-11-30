@@ -1,8 +1,8 @@
 {
-  "versionCode": 205,
-  "versionName": "5.1.0-bug5",
-  "sha256": "C5C695B59E8B2082C5CA19234709B0581EEC071A39C5E53CC64B44DA23A3F4D1",
+  "versionCode": 208,
+  "versionName": "5.1.0-bug8",
+  "sha256": "F6BEFD79D311EB4DD80275D1567017B4870C98C42968B1CEE99E0FBBED010ADA",
   "apk": "https://raw.githubusercontent.com/Davenova/wavecraft-test/main/app-release.apk",
-  "size": 4773326,
-  "notes": "Player: loading skeleton in the exact shape of the cover, no gradient or black block, no colour flash when the cover arrives, offline covers for downloaded songs.\nSearch: suggestions stay while you type, completion arrow, recommended rows, results on submit, order Top result > Songs > Artists > Albums."
+  "size": 0,
+  "notes": "Player: no more black bar or mismatched colours when you skip songs quickly.\nImport: CSV, JSON, M3U and playlist links are read more reliably. Exact versions of a song are kept, nothing is merged or skipped silently, and a full report shows what was added.\nLinks: share text, youtu.be and YouTube Music browse links now work.\nImport page: smooth loading skeleton, live progress, a preview of the first songs and seamless transitions."
 }
