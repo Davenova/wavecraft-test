@@ -1,7 +1,8 @@
 {
-  "versionCode": 200,
-  "versionName": "5.1.0.ui8.0",
-  "sha256": "73076C581991FAB78210DAEC68B74D89F6FB349C82C820B7C6F80875E4681EA9",
+  "versionCode": 205,
+  "versionName": "5.1.0-bug5",
+  "sha256": "C5C695B59E8B2082C5CA19234709B0581EEC071A39C5E53CC64B44DA23A3F4D1",
   "apk": "https://raw.githubusercontent.com/Davenova/wavecraft-test/main/app-release.apk",
-  "notes": "update"
+  "size": 4773326,
+  "notes": "Player: loading skeleton in the exact shape of the cover, no gradient or black block, no colour flash when the cover arrives, offline covers for downloaded songs.\nSearch: suggestions stay while you type, completion arrow, recommended rows, results on submit, order Top result > Songs > Artists > Albums."
 }
