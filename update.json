@@ -1,8 +1,8 @@
 {
-  "versionCode": 208,
-  "versionName": "5.1.0-bug8",
-  "sha256": "F6BEFD79D311EB4DD80275D1567017B4870C98C42968B1CEE99E0FBBED010ADA",
+  "versionCode": 222,
+  "versionName": "5.1.0-imp4",
+  "sha256": "2054C871ECC0B903A5DEE351852D8CE53E38C3957256DF935F9102AFA2D22374",
   "apk": "https://raw.githubusercontent.com/Davenova/wavecraft-test/main/app-release.apk",
   "size": 0,
-  "notes": "Player: no more black bar or mismatched colours when you skip songs quickly.\nImport: CSV, JSON, M3U and playlist links are read more reliably. Exact versions of a song are kept, nothing is merged or skipped silently, and a full report shows what was added.\nLinks: share text, youtu.be and YouTube Music browse links now work.\nImport page: smooth loading skeleton, live progress, a preview of the first songs and seamless transitions."
+  "notes": "few minor updates and fixes"
 }
