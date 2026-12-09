@@ -1,8 +1,8 @@
 {
-  "versionCode": 222,
-  "versionName": "5.1.0-imp4",
-  "sha256": "2054C871ECC0B903A5DEE351852D8CE53E38C3957256DF935F9102AFA2D22374",
+  "versionCode": 234,
+  "versionName": "5.1.0-imp16",
+  "sha256": "E232146B17BC9AD29C8D0CC90F2A70ABC91931442141A1AC8F19735085482524",
   "apk": "https://raw.githubusercontent.com/Davenova/wavecraft-test/main/app-release.apk",
   "size": 0,
-  "notes": "few minor updates and fixes"
+  "notes": "Improved import playlist page, fixed spotify & ytm sync issue"
 }
