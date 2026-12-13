@@ -1,8 +1,8 @@
 {
-  "versionCode": 236,
-  "versionName": "5.1.0-p12",
-  "sha256": "2D831D565E780575CC036CE543095B4893CD27A1CF990F0382DFB55CE41145FF",
+  "versionCode": 240,
+  "versionName": "5.1.0-p16",
+  "sha256": "40A941E567F470226507DEDBFDA55D1CF5E93BA878B4FB7224996BC572859AC1",
   "apk": "https://raw.githubusercontent.com/Davenova/wavecraft-test/main/app-release.apk",
   "size": 0,
-  "notes": "Improved import playlist page ui, added sort menu"
+  "notes": "Improved playlist page ui design & couple minor fixes"
 }
