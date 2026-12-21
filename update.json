@@ -1,8 +1,8 @@
 {
-  "versionCode": 240,
-  "versionName": "5.1.0-p16",
-  "sha256": "40A941E567F470226507DEDBFDA55D1CF5E93BA878B4FB7224996BC572859AC1",
+  "versionCode": 241,
+  "versionName": "5.1.0-bug17",
+  "sha256": "DF4411CDE6CD6FBEEF727AE93597CFBFE01A3D0F76898270FF62091501F3B974",
   "apk": "https://raw.githubusercontent.com/Davenova/wavecraft-test/main/app-release.apk",
   "size": 0,
-  "notes": "Improved playlist page ui design & couple minor fixes"
+  "notes": "Improved Stability & Fixed seeking issue"
 }
